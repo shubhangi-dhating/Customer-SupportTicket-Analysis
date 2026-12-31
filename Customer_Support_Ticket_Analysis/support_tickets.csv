@@ -1,0 +1,51 @@
+Ticket_ID,Customer_Name,Category,Urgency,Issue
+T001,Priya,Login,High,Unable to log in to account
+T002,Priya,Payment,Medium,Payment transaction failed
+T003,Amit,Refund,High,Refund has not been received
+T004,Pooja,Technical,High,Application keeps crashing
+T005,Neha,Login,Low,Unable to log in to account
+T006,Anjali,Login,High,Unable to log in to account
+T007,Pooja,Login,Medium,Unable to log in to account
+T008,Sneha,Refund,Low,Refund has not been received
+T009,Priya,Payment,Medium,Payment transaction failed
+T010,Amit,Refund,Medium,Refund has not been received
+T011,Amit,Delivery,Low,Order delivery is delayed
+T012,Anjali,Technical,High,Application keeps crashing
+T013,Rohan,Payment,High,Payment transaction failed
+T014,Sneha,Technical,High,Application keeps crashing
+T015,Karan,Login,High,Unable to log in to account
+T016,Rahul,Technical,High,Application keeps crashing
+T017,Arjun,Payment,High,Payment transaction failed
+T018,Rohan,Login,Medium,Unable to log in to account
+T019,Arjun,Login,Medium,Unable to log in to account
+T020,Anjali,Technical,High,Application keeps crashing
+T021,Pooja,Payment,High,Payment transaction failed
+T022,Rahul,Refund,Low,Refund has not been received
+T023,Amit,Refund,Medium,Refund has not been received
+T024,Sneha,Refund,Low,Refund has not been received
+T025,Priya,Login,Medium,Unable to log in to account
+T026,Priya,Payment,High,Payment transaction failed
+T027,Neha,Login,Low,Unable to log in to account
+T028,Pooja,Login,Medium,Unable to log in to account
+T029,Arjun,Refund,Medium,Refund has not been received
+T030,Rohan,Refund,Medium,Refund has not been received
+T031,Rahul,Payment,High,Payment transaction failed
+T032,Neha,Delivery,Medium,Order delivery is delayed
+T033,Arjun,Delivery,Medium,Order delivery is delayed
+T034,Karan,Technical,High,Application keeps crashing
+T035,Sneha,Delivery,High,Order delivery is delayed
+T036,Anjali,Login,Medium,Unable to log in to account
+T037,Rohan,Delivery,Medium,Order delivery is delayed
+T038,Arjun,Technical,Medium,Application keeps crashing
+T039,Anjali,Refund,High,Refund has not been received
+T040,Rahul,Delivery,High,Order delivery is delayed
+T041,Rohan,Technical,Low,Application keeps crashing
+T042,Rohan,Refund,Low,Refund has not been received
+T043,Priya,Login,Low,Unable to log in to account
+T044,Anjali,Delivery,Low,Order delivery is delayed
+T045,Pooja,Login,High,Unable to log in to account
+T046,Pooja,Payment,Low,Payment transaction failed
+T047,Pooja,Delivery,High,Order delivery is delayed
+T048,Rahul,Technical,High,Application keeps crashing
+T049,Anjali,Delivery,High,Order delivery is delayed
+T050,Anjali,Delivery,High,Order delivery is delayed
